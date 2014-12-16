@@ -11,7 +11,8 @@
 
 Global Web Browser stats by [w3counter](http://www.w3counter.com/globalstats.php).
 
-## To consider [screen readers don’t use JavaScript](http://a11yproject.com/posts/myth-screen-readers-dont-use-javascript/). You can add the CSS and mordernizr.
+
+To consider [screen readers don’t use JavaScript](http://a11yproject.com/posts/myth-screen-readers-dont-use-javascript/). You can add the CSS and mordernizr.
 
 **drawer-navbar.less**
 ``` css
@@ -20,7 +21,7 @@ Global Web Browser stats by [w3counter](http://www.w3counter.com/globalstats.php
 }
 ```
 
-** footer.html **
+**footer.html**
 ``` html
 <script src="//cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.min.js"></script>
 
