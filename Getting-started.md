@@ -1,6 +1,6 @@
 There are a couple ways to download drawer.
 
-- [download][1] the release ZIP.
+- [download][1] the released ZIP.
 - clone the reop `https://github.com/blivesta/drawer.git`
 
 ```
