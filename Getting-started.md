@@ -10,7 +10,7 @@ $ grunt b
 $ grunt
 ```
 
-And finally, open `http://0.0.0.0:9999`
+And finally, open `http://0.0.0.0:9999` in your browser.
 
 ## Requirements
 
