@@ -3,10 +3,12 @@ There are a couple ways to download drawer.
 - [download][1] the release ZIP.
 - clone the reop `https://github.com/blivesta/drawer.git`
 
-> - # npm install drawer
-> - # bower install drawer
-> - # grunt b
-> - # grunt
+```
+$ npm install drawer
+$ bower install drawer
+$ grunt b
+$ grunt
+```
 
 And finally, open `http://0.0.0.0:9999`
 
