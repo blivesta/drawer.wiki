@@ -4,7 +4,8 @@ Global Web Browser stats by [w3counter](http://www.w3counter.com/globalstats.php
 - Firefox
 - Safari 
 - Opera 
-- IE 
+- IE
+
  > - drawer mode: navbar IE7+
  > - drawer mode: responsive IE7+
  > - drawer mode: default IE9+
