@@ -10,7 +10,7 @@ Global Web Browser stats by [w3counter](http://www.w3counter.com/globalstats.php
  > - mode: responsive IE7+
  > - mode: default IE9+
 
-To consider [screen readers don’t use JavaScript](http://a11yproject.com/posts/myth-screen-readers-dont-use-javascript/). You can add the CSS and mordernizr.
+To consider [screen readers don’t use JavaScript](http://a11yproject.com/posts/myth-screen-readers-dont-use-javascript/). You can add the CSS.
 
 **drawer-navbar.less**
 ``` css
@@ -18,6 +18,8 @@ To consider [screen readers don’t use JavaScript](http://a11yproject.com/posts
   display: block;
 }
 ```
+
+If You want mobile touch Event. You cann add the mordernizr.
 
 **footer.html**
 ``` html
