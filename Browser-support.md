@@ -1,16 +1,15 @@
+Global Web Browser stats by [w3counter](http://www.w3counter.com/globalstats.php).
+
 - Chrome
 - Firefox
 - Safari 
 - Opera 
 - IE 
 
-> **note**
-> - drawer mode: navbar IE7+
-> - drawer mode: responsive IE7+
-> - drawer mode: default IE9+
-
-Global Web Browser stats by [w3counter](http://www.w3counter.com/globalstats.php).
-
+ > **note**
+ > - drawer mode: navbar IE7+
+ > - drawer mode: responsive IE7+
+ > - drawer mode: default IE9+
 
 To consider [screen readers don’t use JavaScript](http://a11yproject.com/posts/myth-screen-readers-dont-use-javascript/). You can add the CSS and mordernizr.
 
