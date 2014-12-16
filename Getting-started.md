@@ -14,11 +14,13 @@ And finally, open `http://0.0.0.0:9999`
 
 ## Requirements
 
-- [npm][2]
-- [jekyll][3]
-- [bower][4]
+- [nodejs][2]
+- [npm][3]
+- [jekyll][4]
+- [bower][5]
 
 [1]: https://github.com/blivesta/drawer/releases        "download"
-[2]: https://www.npmjs.com/                             "npm"
-[3]: http://jekyllrb.com/                               "jekyll"
-[4]: http://bower.io/                                   "bower" 
+[2]: http://www.nodejs.org/                             "nodejs"
+[3]: https://www.npmjs.com/                             "npm"
+[4]: http://jekyllrb.com/                               "jekyll"
+[5]: http://bower.io/                                   "bower" 
