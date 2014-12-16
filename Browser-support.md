@@ -5,6 +5,6 @@
 - IE 
 
 > **note**
-> - drawer navbar IE7+
-> - drawer responsive IE7+
-> - drawer default IE9+
+> - drawer mode: navbar IE7+
+> - drawer mode: responsive IE7+
+> - drawer mode: default IE9+
