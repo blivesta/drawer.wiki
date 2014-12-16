@@ -3,5 +3,5 @@
 * HTML MARKUP
 * LESS/CSS
 * Javascript
-* Browser support
+* [Browser support](https://github.com/blivesta/drawer/wiki/Browser-support)
 * Tested
