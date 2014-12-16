@@ -2,8 +2,8 @@ Global Web Browser stats by [w3counter](http://www.w3counter.com/globalstats.php
 
 - Chrome
 - Firefox
-- Safari 
-- Opera 
+- Safari
+- Opera
 - IE
 
  > - drawer mode: navbar IE7+
