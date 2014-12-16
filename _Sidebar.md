@@ -1,4 +1,4 @@
-* Getting started
+* [getting started](https://github.com/blivesta/drawer/wiki/Getting-started)
 * HTML MARKUP
 * LESS/CSS
 * Javascript
