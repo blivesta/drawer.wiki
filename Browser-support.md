@@ -10,7 +10,7 @@ Global Web Browser stats by [w3counter](http://www.w3counter.com/globalstats.php
  > - mode: responsive IE7+
  > - mode: default IE9+
 
-To consider [screen readers don’t use JavaScript](http://a11yproject.com/posts/myth-screen-readers-dont-use-javascript/). You can add the CSS for dropdown menu.
+To consider [screen readers don’t use JavaScript](http://a11yproject.com/posts/myth-screen-readers-dont-use-javascript/). You can add the CSS, modernizr.js for dropdown menu.
 
 **drawer-navbar.less**
 ``` css
@@ -19,7 +19,7 @@ To consider [screen readers don’t use JavaScript](http://a11yproject.com/posts
 }
 ```
 
-If You want touch event on mobile browsers. You can add the mordernizr.js.
+If you want touch event on mobile browsers. You can add the mordernizr.js.
 
 **footer.html**
 ``` html
