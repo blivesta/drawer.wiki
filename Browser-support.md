@@ -19,7 +19,7 @@ To consider [screen readers don’t use JavaScript](http://a11yproject.com/posts
 }
 ```
 
-If You want mobile touch event. You can add the mordernizr.
+If You want touch event on mobile browsers. You can add the mordernizr.
 
 **footer.html**
 ``` html
