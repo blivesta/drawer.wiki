@@ -1,3 +1,5 @@
+(draft v2.2.0)
+
 Drawer is designed to support the cross-browser. Compatible with IE7+ including old mobile browsers.
 Global Web Browser stats by [w3counter](http://www.w3counter.com/globalstats.php).
 
