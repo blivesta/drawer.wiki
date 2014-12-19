@@ -11,7 +11,7 @@
 </ul>
 ```
 
-## 1 level
+**level 1**
 
 ``` html
 <ul>
@@ -19,7 +19,7 @@
 </ul>
 ```
 
-## 2 level
+**level 2**
 
 ``` html
 <ul>
