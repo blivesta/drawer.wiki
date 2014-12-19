@@ -79,31 +79,31 @@
 
 **Fixed navbar & dropdown menu**
 
-  ``` html
-  <body class="drawer drawer-left drawer-navbar drawer-fixed">
+``` html
+<body class="drawer drawer-left drawer-navbar drawer-fixed">
 
-    <header role="banner">
-    <div class="drawer-header">
-      ...
-    </div>
-    <div class="drawer-main drawer-navbar-default">
-      <nav class="drawer-nav" role="navigation">
-        <div class="drawer-brand"><a href="./">drawer</a></div>
+  <header role="banner">
+  <div class="drawer-header">
+    ...
+  </div>
+  <div class="drawer-main drawer-navbar-default">
+    <nav class="drawer-nav" role="navigation">
+      <div class="drawer-brand"><a href="./">drawer</a></div>
 
-        <ul>
-          <li class="dropdown drawer-dropdown">
-            <a href="#" data-toggle="dropdown" role="button" aria-expanded="false">Demo <span class="caret"></span></a>
-            <ul class="dropdown-menu" role="menu">
-            <li><a href="./">About</a></li>
-            </ul>
-          </li>
-          <li class="dropdown drawer-dropdown-hover">
-            ...
+      <ul>
+        <li class="dropdown drawer-dropdown">
+          <a href="#" data-toggle="dropdown" role="button" aria-expanded="false">Demo <span class="caret"></span></a>
+          <ul class="dropdown-menu" role="menu">
+          <li><a href="./">About</a></li>
         </ul>
+        </li>
+        <li class="dropdown drawer-dropdown-hover">
+          ...
+      </ul>
 
-      ...
-  </body>
-  ```
+    ...
+</body>
+```
 
 **CSS**
 - Theme
