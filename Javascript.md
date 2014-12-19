@@ -35,12 +35,14 @@ $('#element').on('drawer.closed');
 ```
 
 ## Dropdown seletor
+dropdown.js
 
 ``` javascript
 var nav = '.drawer-nav'
 ```
 
 ## Dropdown hover
+HTML footer
 
 ``` javascript
 $('.drawer-dropdown-hover').hover(function(){ 
