@@ -12,7 +12,7 @@
     </nav>
   </header>
 
-  <main id="content" class="masthead" role="main">
+  <main id="content">
     content
   </main>
 </body>
