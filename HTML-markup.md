@@ -13,6 +13,8 @@
 <script src="../dist/js/jquery.drawer.min.js"></script>
 ```
 
+## Step 2: HTML markup
+
 ``` html
 <body class="drawer drawer-right">
 
@@ -43,3 +45,12 @@
 
 </body>
 ```
+
+**Responsive markup**
+- Left position
+
+  ``` html
+  <body class="drawer drawer-left drawer-responsive">
+  ...
+  </body>
+  ```
