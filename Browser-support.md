@@ -15,7 +15,7 @@ Global Web Browser stats by [Browser market share](http://www.netmarketshare.com
 
 ### Conditional comment
 
-``` html
+``` javascript
 <!--[if lt IE 9]>
 <script async src="//cdn.jsdelivr.net/html5shiv/3.7.2/html5shiv.min.js"></script>
 <script src="//cdn.jsdelivr.net/respond/1.4.2/respond.min.js"></script>
