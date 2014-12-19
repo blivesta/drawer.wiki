@@ -6,8 +6,7 @@ There are a couple ways to download drawer.
 - clone the reop `https://github.com/blivesta/drawer.git`
 
   ``` bash
-  $ npm install drawer
-  $ bower install drawer
+  $ npm install
   $ grunt b
   $ grunt
   ```
