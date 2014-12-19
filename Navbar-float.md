@@ -10,7 +10,7 @@
 </ul>
 ```
 
-**Selector**
+**Seletor**
 ``` css
 ul.drawer-navbar-right
 ```
