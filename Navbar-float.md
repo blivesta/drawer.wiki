@@ -1,7 +1,4 @@
-**Selector**
-``` css
-ul.drawer-navbar-right
-```
+**Right navbar**
 
 ``` html
 <ul class="drawer-navbar-right">
@@ -11,4 +8,9 @@ ul.drawer-navbar-right
     </ul>
   </li>
 </ul>
+```
+
+**Selector**
+``` css
+ul.drawer-navbar-right
 ```
