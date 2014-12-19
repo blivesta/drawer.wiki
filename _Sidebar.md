@@ -1,7 +1,6 @@
-* [Home](https://github.com/blivesta/drawer/wiki)
-* [Getting started](https://github.com/blivesta/drawer/wiki/Getting-started)
-* HTML MARKUP
-* LESS/CSS
-* Javascript
-* [Browser support](https://github.com/blivesta/drawer/wiki/Browser-support)
-* Tested
+- [Getting started](https://github.com/blivesta/drawer/wiki/Getting-started)
+- [HTML MARKUP](https://github.com/blivesta/drawer/wiki/HTML-markup)
+- [CSS](https://github.com/blivesta/drawer/wiki/CSS)
+- [Javascript](https://github.com/blivesta/drawer/wiki/Javascript)
+- [Browser support](https://github.com/blivesta/drawer/wiki/Browser-support)
+- Tested
