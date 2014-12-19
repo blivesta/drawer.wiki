@@ -21,7 +21,7 @@ And finally, open `http://0.0.0.0:9999` in your browser.
 
 ### dependencies
 
-- jQuery[6]
+- [jQuery][6]
 - [iScroll][7]
 - [Dropdown][8]
 
