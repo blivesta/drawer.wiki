@@ -1,5 +1,12 @@
 (draft v2.2.0)
 
+Drawer markup can be used in various ways such as lovely sites: 
+
+- [Awwwards](http://www.awwwards.com/)
+- [HTML5 Doctor](http://html5doctor.com/)
+- [A List Apart](http://alistapart.com/) 
+
+
 ## Step 1: Link required files
 
 ``` html
