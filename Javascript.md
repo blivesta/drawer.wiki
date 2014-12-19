@@ -32,6 +32,12 @@ $('#element').on('drawer.opened');
 $('#element').on('drawer.closed');
 ```
 
+## Dropdown seletor
+
+``` javascript
+var nav = '.drawer-nav'
+```
+
 ## Dropdown hover
 
 ``` javascript
