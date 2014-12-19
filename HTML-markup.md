@@ -105,14 +105,6 @@
 </body>
 ```
 
-**CSS**
-- Theme
-
-  ``` css
-  .drawer-defult
-  .drawer-navbar-default
-  ```
-
 ## Step 3: Call the Drawer
 
 ``` javascript
