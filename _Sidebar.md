@@ -2,6 +2,7 @@
 - [Getting started](https://github.com/blivesta/drawer/wiki/Getting-started)
 - [HTML markup](https://github.com/blivesta/drawer/wiki/HTML-markup)
   - [Menu](https://github.com/blivesta/drawer/wiki/Menu)
+  - [Dropdown & hover](https://github.com/blivesta/drawer/wiki/Dropdown-&-hover)
   - [Navbar float](https://github.com/blivesta/drawer/wiki/Navbar-float)
   - form
 - [CSS](https://github.com/blivesta/drawer/wiki/CSS)
