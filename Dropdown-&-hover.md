@@ -27,7 +27,7 @@ $('.drawer-dropdown-hover').hover(function(){
 });
 ```
 
-**Selector**
+**Seletor**
 
 ``` css
 .drawer-dropdown
