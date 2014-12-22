@@ -32,6 +32,8 @@ $('.drawer-dropdown-hover').hover(function(){
 ``` css
 .drawer-dropdown
 .drawer-dropdown-hover
+
+or your custom class
 ```
 
 
