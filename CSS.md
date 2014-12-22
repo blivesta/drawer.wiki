@@ -1,6 +1,9 @@
 (draft v2.2.0)
 
 ## CSS
+
+Drawer uses only fixed position. Not used absolute.
+ 
 - Theme
 
 ``` css
