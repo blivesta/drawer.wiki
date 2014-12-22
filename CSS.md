@@ -2,7 +2,7 @@
 
 ## CSS
 
-Drawer uses only fixed position. Not used absolute.
+Drawer uses only fixed position in especial. Not used absolute.
  
 - Theme
 
