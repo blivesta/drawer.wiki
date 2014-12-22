@@ -33,7 +33,7 @@ $('.drawer-dropdown-hover').hover(function(){
 .drawer-dropdown
 .drawer-dropdown-hover
 
-or your custom class
+or custom class of your platform menu
 ```
 
 
