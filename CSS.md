@@ -19,5 +19,5 @@ drawer uses [grunt-autoprefixer](https://github.com/nDmitry/grunt-autoprefixer).
 
 ## Deprecated off screen
 
-If you want 'Off Screen(or Off Canvas)', Do not use left position. You need to be very careful with { left: -000px } in safari on iOS 8 only. 
+If you want 'Off Screen(or Off Canvas)', Do not use minus left value of property. You need to be very careful with it. This is a fixed position issue in safari on iOS8. 
 
