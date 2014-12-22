@@ -11,17 +11,30 @@ $(document).ready(function() {
 ## API Methods
 
 ``` javascript
+// Option
+$(".drawer").drawer({
+  apiClass: "element"
+});
+
 // Open
-$('#element').drawer('open');
+$('.element').on(function)() {
+  $('.drawer').drawer('open');
+});
 
 // close
-$('#element').drawer('close');
+$('.element').on(function)() {
+  $('.drawer').drawer('close');
+});
 
 // toggle
-$('#element').drawer('toggle');
+$('.element').on(function)() {
+  $('.drawer').drawer('toggle');
+});
 
 // destroy
-$('#element').drawer('destroy');
+$('.element').on(function)() {
+  $('.drawer').drawer('destroy');
+});
 ```
 
 ## Events
