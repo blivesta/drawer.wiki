@@ -6,7 +6,7 @@
  
 ## Android
 
-[Platform usage](http://en.wikipedia.org/wiki/Android_(operating_system)#cite_ref-251)
+Distribution of version 2.2 Froyo is 0.5% according to [Platform usage](http://en.wikipedia.org/wiki/Android_(operating_system)#cite_ref-251)
 
 **Phone**
 
