@@ -15,4 +15,4 @@ Drawer is a small CSS3 and jQuery plugin for app style drawer menu.
 - [Javascript](https://github.com/blivesta/drawer/wiki/Javascript)
 - [Browser support](https://github.com/blivesta/drawer/wiki/Browser-support)
   - [Accessibility](https://github.com/blivesta/drawer/wiki/Accessibility)
-- Tested
+- [Tested](https://github.com/blivesta/drawer/wiki/Tested)
