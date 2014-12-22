@@ -1,8 +1,8 @@
 ## iOS
 
-- iPhone 4
-- iPhone 5
-- iPhone 6
+- iPhone 4 iOS7
+- iPhone 5 iOS8
+- iPhone 6 iOS8
  
 ## Android
 
