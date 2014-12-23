@@ -1,4 +1,4 @@
-## `<ul>`, `<li>` tags
+## Using ul, li tags
 
 **default**
 ``` html
