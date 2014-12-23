@@ -88,7 +88,7 @@ Drawer markup can be used in various ways such as lovely sites:
   <body class="drawer drawer-left drawer-navbar drawer-fixed">
   ```
 
-**Fixed navbar & dropdown menu**
+**Example** Fixed navbar & dropdown menu
 
 ``` html
 <body class="drawer drawer-left drawer-navbar drawer-fixed">
