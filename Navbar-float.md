@@ -1,4 +1,4 @@
-**Right navbar**
+## Right navbar
 
 ``` html
 <ul class="drawer-navbar-right">
