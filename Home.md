@@ -1,6 +1,6 @@
 Drawer is a small CSS3 and jQuery plugin for app style drawer menu.
 
-![drawer fixed navigation](https://lh5.googleusercontent.com/-9L0kcAynmy8/VJQFK_uMzCI/AAAAAAAABbY/g9gjkhgTGyY/w651-h330-no/drawer-fixed-nav.gif)
+![drawer fixed navigation](https://lh4.googleusercontent.com/-EPBGXdbSdrE/VJkX96qfeEI/AAAAAAAABcQ/c1GAi2Fbqu8/w762-h345-no/drawer-openning.gif)
 
 # Table of Contents
 
