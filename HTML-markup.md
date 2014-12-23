@@ -1,6 +1,6 @@
 (draft v2.2.0)
 
-## Your navigation menu markup
+## What's your menu
 
 Drawer markup can be used in various ways such as lovely sites: 
 
