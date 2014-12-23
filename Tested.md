@@ -1,8 +1,9 @@
 ## iOS
 
-- iPhone 4 iOS7
-- iPhone 5 iOS8
-- iPhone 6 iOS8
+| Version | Product                               |
+|---------|---------------------------------------|
+| 7.1     | iPhone6+, iPhone6, iPhone5s, iPhone4s |
+| 8.1     | iPhone6+, iPhone6, iPhone5s, iPhone4s |
  
 ## Android
 
