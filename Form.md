@@ -1,8 +1,10 @@
 ## Form tag
 
+![drawer form](https://lh5.googleusercontent.com/-NwCOXQ-8J2A/VJlWPLrPnAI/AAAAAAAABck/D5gAT9lZljs/w714-h397-no/drawer-from.gif)
+
 **Add HTML**
 
-in drawer-main
+`in .drawer-main`
 
 ``` html
 <form class="drawer-form drawer-form-right" role="search">
