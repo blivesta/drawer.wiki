@@ -1,4 +1,4 @@
-## Right navbar
+## Floating navbar
 
 ``` html
 <ul class="drawer-navbar-right">
