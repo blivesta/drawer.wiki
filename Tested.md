@@ -6,7 +6,7 @@
  
 ## Android
 
-Distribution of version 2.2 Froyo is 0.5% according to Android Developers [Platform versions](http://developer.android.com/about/dashboards/index.html)
+Distribution of version 2.3 Gingerbread is 9.1%, December 1, 2014, according to Android Developers [Platform versions](http://developer.android.com/about/dashboards/index.html)
 
 **Phone**
 
